@@ -1,0 +1,2 @@
+function scan(){const n=30+Math.floor(Math.random()*40),p=20+Math.floor(Math.random()*20),k=90+Math.floor(Math.random()*40);nEl.textContent=n+" mg/kg";pEl.textContent=p+" mg/kg";kEl.textContent=k+" mg/kg";}
+const nEl=document.getElementById("n"),pEl=document.getElementById("p"),kEl=document.getElementById("k");
